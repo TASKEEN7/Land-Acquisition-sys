@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Add New File</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="header">
+    Add New Land Acquisition File
+</div>
+
+<div class="sub">
+    Flood Spill Channel Division, Narbal
+</div>
+
+<div class="form-container">
+
+    <h2>Add New Case</h2>
+
+    <form id="fileForm">
+        <div class="form-group">
+    <label>File Number</label>
+    <input type="text" id="fileNumber" placeholder="Enter File Number" required>
+</div>
+
+<div class="form-group">
+    <label>Owner Name</label>
+    <input type="text" id="ownerName" placeholder="Enter Owner Name" required>
+</div>
+
+<div class="form-group">
+    <label>Father / Husband Name</label>
+    <input type="text" id="fatherName" placeholder="Enter Father/Husband Name">
+</div>
+
+<div class="form-group">
+    <label>Village</label>
+    <input type="text" id="village" placeholder="Enter Village Name">
+</div>
+
+<div class="form-group">
+    <label>Khasra Number</label>
+    <input type="text" id="khasraNo" placeholder="Enter Khasra Number">
+</div>
+
+<div class="form-group">
+    <label>Land Area (Kanal/Marla/Sft)</label>
+    <input type="text" id="landArea" placeholder="Example: 2 Kanal 10 Marla">
+</div>
+
+<div class="form-group">
+    <label>Rate per Kanal (₹)</label>
+    <input
+        type="number"
+        id="ratePerMarla"
+        placeholder="Enter Rate per Kanal"
+        min="0">
+</div>
+
+<div class="form-group">
+    <label>Land Compensation (₹)</label>
+    <input
+        type="number"
+        id="landCompensation"
+        placeholder="Auto Calculated"
+        readonly>
+</div>
+
+<div class="form-group">
+    <label>Tree Compensation (₹)</label>
+    <input
+        type="number"
+        id="treeCompensation"
+        placeholder="Enter Tree Compensation"
+        value="0"
+        min="0">
+</div>
+
+<div class="form-group">
+    <label>Fruit Compensation (₹)</label>
+    <input
+        type="number"
+        id="fruitCompensation"
+        placeholder="Enter Fruit Compensation"
+        value="0"
+        min="0">
+</div>
+<div class="form-group">
+    <label>Construction Compensation (₹)</label>
+    <input type="number"
+           id="constructionCompensation"
+           placeholder="Enter Construction Compensation"
+           value="0"
+           min="0">
+</div>
+
+<div class="form-group">
+    <label>Total Compensation (₹)</label>
+    <input type="number"
+           id="totalCompensation"
+           placeholder="Auto Calculated"
+           readonly>
+</div>
+
+<div class="form-group">
+    <label>Paid Amount (₹)</label>
+    <input type="number"
+           id="paidAmount"
+           placeholder="Enter Paid Amount"
+           value="0"
+           min="0">
+</div>
+
+<div class="form-group">
+    <label>Balance Amount (₹)</label>
+    <input type="number"
+           id="balanceAmount"
+           placeholder="Auto Calculated"
+           readonly>
+</div>
+<button type="submit" class="btn">
+    Save File
+</button>
+
+    </form>
+
+</div>
+
+<script src="add-file.js"></script>
+</body>
+</html>

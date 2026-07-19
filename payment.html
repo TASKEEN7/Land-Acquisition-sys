@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Payment Register</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="header">
+💳 Payment Register
+</div>
+
+<div class="sub-header">
+Flood Spill Channel Division, Narbal
+</div>
+
+<div class="form-container">
+
+<h2>Record Compensation Payment</h2>
+
+<form id="paymentForm">
+
+<div class="form-group">
+
+<label>Select File</label>
+
+<select id="fileSelect" required>
+
+<option value="">
+-- Select Land Acquisition File --
+</option>
+
+</select>
+
+</div>
+
+<div class="form-group">
+
+<label>File Number</label>
+
+<input
+type="text"
+id="fileNumber"
+readonly>
+
+</div>
+
+<div class="form-group">
+
+<label>Owner Name</label>
+
+<input
+type="text"
+id="ownerName"
+readonly>
+
+</div>
+
+<div class="form-group">
+
+<label>Village</label>
+
+<input
+type="text"
+id="village"
+readonly>
+
+</div>
+<div class="form-group">
+
+<label>Total Compensation (₹)</label>
+
+<input
+type="number"
+id="totalCompensation"
+readonly>
+
+</div>
+
+<div class="form-group">
+
+<label>Previously Paid Amount (₹)</label>
+
+<input
+type="number"
+id="previousPaid"
+readonly>
+
+</div>
+
+<div class="form-group">
+
+<label>Current Balance (₹)</label>
+
+<input
+type="number"
+id="currentBalance"
+readonly>
+
+</div>
+
+<div class="form-group">
+
+<label>New Payment Amount (₹)</label>
+
+<input
+type="number"
+id="newPayment"
+min="0"
+placeholder="Enter payment amount"
+required>
+
+</div>
+
+<div class="form-group">
+
+<label>Payment Date</label>
+
+<input
+type="date"
+id="paymentDate"
+required>
+
+</div>
+
+<div class="form-group">
+
+<label>Payment Remarks</label>
+
+<textarea
+id="paymentRemarks"
+rows="3"
+placeholder="Enter payment remarks"></textarea>
+
+</div>
+<br>
+
+<div style="display:flex; gap:15px; justify-content:center; flex-wrap:wrap;">
+
+<button type="submit">
+💾 Save Payment
+</button>
+
+<button type="button"
+onclick="window.location.href='payment-history.html'">
+📜 Payment History
+</button>
+
+<button type="button"
+onclick="window.location.href='dashboard.html'">
+🏠 Dashboard
+</button>
+
+</div>
+
+</form>
+
+</div>
+
+<div class="footer">
+Land Acquisition Management System V2
+<br>
+Flood Spill Channel Division, Narbal
+</div>
+
+<script src="payment.js"></script>
+
+</body>
+
+</html>

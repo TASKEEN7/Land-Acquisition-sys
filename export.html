@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Export Data</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="header">
+📤 Export Land Acquisition Data
+</div>
+
+<div class="sub-header">
+Flood Spill Channel Division, Narbal
+</div>
+
+<div class="form-container">
+
+<h2>Export Data</h2>
+
+<p style="text-align:center; margin-bottom:25px;">
+Export Land Acquisition records for office use and backup.
+</p>
+
+<div class="stats">
+
+<div class="card">
+
+<h2 id="exportTotalFiles">0</h2>
+
+<p>Total Files Available</p>
+
+</div>
+
+<div class="card">
+
+<h2 id="exportTotalPayments">0</h2>
+
+<p>Payment Records Available</p>
+
+</div>
+
+</div>
+
+<h2>Select Export Option</h2>
+
+<div class="container">
+
+<div class="menu-card"
+onclick="exportFilesCSV()">
+
+📊
+<br><br>
+
+Export All Files
+
+</div>
+
+<div class="menu-card"
+onclick="exportPaymentsCSV()">
+
+💳
+<br><br>
+
+Export Payment History
+
+</div>
+<div class="menu-card"
+onclick="window.location.href='dashboard.html'">
+
+🏠
+<br><br>
+
+Back to Dashboard
+
+</div>
+
+</div>
+
+</div>
+
+<div class="footer">
+
+Land Acquisition Management System V2
+
+<br>
+
+Flood Spill Channel Division, Narbal
+
+</div>
+
+<script src="export.js"></script>
+
+</body>
+
+</html>

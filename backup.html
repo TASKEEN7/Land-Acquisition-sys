@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Backup & Restore</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="header">
+💾 Backup & Restore
+</div>
+
+<div class="sub-header">
+Flood Spill Channel Division, Narbal
+</div>
+
+<div class="form-container">
+
+<h2>System Data Backup</h2>
+
+<p style="text-align:center; margin-bottom:25px;">
+Create a backup of all Land Acquisition files and payment records,
+or restore data from a previous backup.
+</p>
+
+<div class="stats">
+
+<div class="card">
+
+<h2 id="backupTotalFiles">0</h2>
+
+<p>Total Files</p>
+
+</div>
+
+<div class="card">
+
+<h2 id="backupTotalPayments">0</h2>
+
+<p>Payment Records</p>
+
+</div>
+
+</div>
+
+<h2>Backup & Restore Options</h2>
+
+<div class="container">
+
+<div class="menu-card"
+onclick="createBackup()">
+
+💾
+<br><br>
+
+Create Backup
+
+</div>
+
+<div class="menu-card"
+onclick="document.getElementById('restoreFile').click()">
+
+📥
+<br><br>
+
+Restore Backup
+
+</div>
+<input
+type="file"
+id="restoreFile"
+accept=".json"
+style="display:none;">
+
+<div class="menu-card"
+onclick="window.location.href='dashboard.html'">
+
+🏠
+<br><br>
+
+Back to Dashboard
+
+</div>
+
+</div>
+
+</div>
+
+<div class="footer">
+
+Land Acquisition Management System V2
+
+<br>
+
+Flood Spill Channel Division, Narbal
+
+</div>
+
+<script src="backup.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Statistics</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="header">
+📊 Land Acquisition Statistics
+</div>
+
+<div class="sub-header">
+Flood Spill Channel Division, Narbal
+</div>
+
+<div class="form-container">
+
+<h2>System Statistics</h2>
+
+<div class="stats">
+
+<div class="card">
+<h2 id="statsTotalFiles">0</h2>
+<p>Total Files</p>
+</div>
+
+<div class="card">
+<h2 id="statsTotalOwners">0</h2>
+<p>Total Owners</p>
+</div>
+
+<div class="card">
+<h2 id="statsTotalCompensation">₹ 0</h2>
+<p>Total Compensation</p>
+</div>
+
+<div class="card">
+<h2 id="statsTotalPaid">₹ 0</h2>
+<p>Total Paid</p>
+</div>
+
+<div class="card">
+<h2 id="statsTotalBalance">₹ 0</h2>
+<p>Total Balance</p>
+</div>
+
+<div class="card">
+<h2 id="statsTotalPayments">0</h2>
+<p>Total Payments</p>
+</div>
+
+<div class="card">
+<h2 id="statsFullyPaidFiles">0</h2>
+<p>Fully Paid Files</p>
+</div>
+
+<div class="card">
+<h2 id="statsPartiallyPaidFiles">0</h2>
+<p>Partially Paid Files</p>
+</div>
+
+<div class="card">
+<h2 id="statsUnpaidFiles">0</h2>
+<p>Unpaid Files</p>
+</div>
+
+</div>
+
+<h2>Compensation Overview</h2>
+
+<div style="overflow-x:auto;">
+
+<table>
+
+<thead>
+
+<tr>
+<th>Category</th>
+<th>Amount</th>
+</tr>
+
+</thead>
+
+<tbody>
+
+<tr>
+<td>Total Compensation</td>
+<td id="tableTotalCompensation">₹ 0</td>
+</tr>
+
+<tr>
+<td>Total Paid Amount</td>
+<td id="tableTotalPaid">₹ 0</td>
+</tr>
+
+<tr>
+<td>Total Balance Amount</td>
+<td id="tableTotalBalance">₹ 0</td>
+</tr>
+
+</tbody>
+
+</table>
+
+</div>
+
+<br>
+
+<div style="display:flex;gap:15px;justify-content:center;flex-wrap:wrap;">
+
+<button onclick="window.print()">
+🖨️ Print Statistics
+</button>
+
+<button onclick="window.location.href='dashboard.html'">
+🏠 Dashboard
+</button>
+
+</div>
+
+</div>
+
+<div class="footer">
+Land Acquisition Management System V2
+<br>
+Flood Spill Channel Division, Narbal
+</div>
+
+<script src="statistics.js"></script>
+
+</body>
+</html>

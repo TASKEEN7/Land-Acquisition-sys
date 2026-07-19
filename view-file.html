@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>View File</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="header">
+        👁 View Land Acquisition File
+    </div>
+
+    <div class="sub-header">
+        Flood Spill Channel Division, Narbal
+    </div>
+
+    <div class="form-container">
+
+        <h2>File Details</h2>
+
+        <table>
+
+            <tbody>
+
+                <tr>
+                    <th>File Number</th>
+                    <td id="fileNumber">-</td>
+                </tr>
+
+                <tr>
+                    <th>Owner Name</th>
+                    <td id="ownerName">-</td>
+                </tr>
+
+                <tr>
+                    <th>Father / Husband Name</th>
+                    <td id="fatherName">-</td>
+                </tr>
+
+                <tr>
+                    <th>Village</th>
+                    <td id="village">-</td>
+                </tr>
+
+                <tr>
+                    <th>Khasra Number</th>
+                    <td id="khasraNo">-</td>
+                </tr>
+
+                <tr>
+                    <th>Land Area</th>
+                    <td id="landArea">-</td>
+                </tr>
+
+                <tr>
+                    <th>Land Compensation</th>
+                    <td id="landCompensation">₹ 0</td>
+                </tr>
+
+                <tr>
+                    <th>Tree Compensation</th>
+                    <td id="treeCompensation">₹ 0</td>
+                </tr>
+
+                <tr>
+                    <th>Fruit Compensation</th>
+                    <td id="fruitCompensation">₹ 0</td>
+                </tr>
+
+                <tr>
+                    <th>Construction Compensation</th>
+                    <td id="constructionCompensation">₹ 0</td>
+                </tr>
+
+                <tr>
+                    <th>Total Compensation</th>
+                    <td id="totalCompensation">₹ 0</td>
+                </tr>
+
+                <tr>
+                    <th>Paid Amount</th>
+                    <td id="paidAmount">₹ 0</td>
+                </tr>
+
+                <tr>
+                    <th>Balance Amount</th>
+                    <td id="balanceAmount">₹ 0</td>
+                </tr>
+
+            </tbody>
+
+        </table>
+
+        <br>
+
+        <div style="
+            display:flex;
+            gap:15px;
+            justify-content:center;
+            flex-wrap:wrap;
+        ">
+
+            <button type="button"
+                onclick="editCurrentFile()">
+                ✏️ Edit File
+            </button>
+
+            <button type="button"
+                onclick="window.print()">
+                🖨️ Print
+            </button>
+
+             <button type="button" onclick="deleteCurrentFile()">
+                🗑 Delete File
+            </button>
+            
+            <button type="button"
+                onclick="window.location.href='all-files.html'">
+                📁 All Files
+            </button>
+
+            <button type="button"
+                onclick="window.location.href='dashboard.html'">
+                🏠 Dashboard
+            </button>
+
+        </div>
+
+    </div>
+
+    <div class="footer">
+        Land Acquisition Management System V2
+        <br>
+        Flood Spill Channel Division, Narbal
+    </div>
+
+    <script src="view-file.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Dashboard</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="header">
+
+    <h1>🏛️ Land Acquisition Management System</h1>
+
+    <div class="header-icons">
+        🔔 <span id="notificationCount">0</span>
+    </div>
+
+</div>
+
+<div class="sub-header">
+
+Flood Spill Channel Division, Narbal
+
+<p id="currentDateTime" style="text-align:center;color:#555;font-weight:bold;"></p>
+
+</div>
+
+<div class="stats">
+
+<div class="card" id="totalFiles">
+
+<h2>0</h2>
+
+<p>Total Files</p>
+
+</div>
+
+<div class="card" id="totalOwners">
+
+<h2>0</h2>
+
+<p>Total Owners</p>
+
+</div>
+
+<div class="card" id="totalLandCompensation">
+
+<h2>₹0</h2>
+
+<p>Land Compensation</p>
+
+</div>
+
+<div class="card" id="totalTreeCompensation">
+
+<h2>₹0</h2>
+
+<p>Tree Compensation</p>
+
+</div>
+
+<div class="card" id="totalFruitCompensation">
+
+<h2>₹0</h2>
+
+<p>Fruit Compensation</p>
+
+</div>
+
+<div class="card" id="totalConstructionCompensation">
+
+<h2>₹0</h2>
+
+<p>Construction Compensation</p>
+
+</div>
+<div class="card" id="totalCompensation">
+
+<h2>₹0</h2>
+
+<p>Total Compensation</p>
+
+</div>
+
+<div class="card" id="totalPaid">
+
+<h2>₹0</h2>
+
+<p>Total Paid</p>
+
+</div>
+
+<div class="card" id="totalBalance">
+
+<h2>₹0</h2>
+
+<p>Total Balance</p>
+
+</div>
+<div class="card" id="pendingFiles">
+    <h2>0</h2>
+    <p>Pending Files</p>
+</div>
+
+</div>
+<div class="progress-box">
+    <h3>Payment Progress</h3>
+
+    <div class="progress">
+        <div id="paymentProgress"></div>
+    </div>
+
+    <p id="paymentProgressText">0%</p>
+
+</div>
+
+<div class="chart-box">
+    <h3>Compensation Summary</h3>
+<canvas id="compensationChart" width="350" height="350"></canvas>    
+</div>
+
+<div class="container">
+
+<div class="menu-card"
+onclick="window.location.href='add-file.html'">
+
+📁
+<br><br>
+
+New File
+
+</div>
+
+<div class="menu-card"
+onclick="window.location.href='all-files.html'">
+
+📂
+<br><br>
+
+All Files
+
+</div>
+
+<div class="menu-card"
+onclick="window.location.href='search.html'">
+
+🔍
+<br><br>
+
+Search File
+
+</div>
+
+<div class="menu-card"
+onclick="window.location.href='payment.html'">
+
+💳
+<br><br>
+
+Payment Register
+
+</div>
+
+<div class="menu-card"
+onclick="window.location.href='payment-history.html'">
+
+📜
+<br><br>
+
+Payment History
+
+</div>
+
+<div class="menu-card"
+onclick="window.location.href='reports.html'">
+
+📄
+<br><br>
+
+Reports
+
+</div>
+<div class="menu-card"
+onclick="window.location.href='statistics.html'">
+
+📊
+<br><br>
+
+Statistics
+
+</div>
+
+<div class="menu-card"
+onclick="window.location.href='backup.html'">
+
+💾
+<br><br>
+
+Backup
+
+</div>
+
+<div class="menu-card"
+onclick="window.location.href='settings.html'">
+
+⚙️
+<br><br>
+
+Settings
+
+</div>
+
+<div class="menu-card"
+onclick="logout()">
+
+🚪
+<br><br>
+
+Logout
+
+</div>
+
+</div>
+
+<div class="footer">
+
+© 2026 Land Acquisition Management System<br>
+
+           Revenue Section
+
+Flood Spill Channel Division, Narbal
+
+</div>
+
+<script>
+
+function logout(){
+
+if(confirm("Are you sure you want to logout?")){
+
+window.location.href="index.html";
+
+}
+
+}
+
+</script>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
+<script src="dashboard.js"></script>
+
+<script>
+
+function logout(){
+
+if(confirm("Are you sure you want to logout?")){
+
+window.location.href="index.html";
+
+}
+
+}
+
+</script>
+
+</body>
+
+</html>

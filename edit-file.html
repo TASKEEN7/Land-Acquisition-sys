@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Edit File</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="header">
+        ✏️ Edit Land Acquisition File
+    </div>
+
+    <div class="sub-header">
+        Flood Spill Channel Division, Narbal
+    </div>
+
+    <div class="form-container">
+
+        <h2>Edit File Details</h2>
+
+        <div class="form-group">
+            <label>File Number</label>
+            <input type="text" id="fileNumber">
+        </div>
+
+        <div class="form-group">
+            <label>Owner Name</label>
+            <input type="text" id="ownerName">
+        </div>
+
+        <div class="form-group">
+            <label>Father / Husband Name</label>
+            <input type="text" id="fatherName">
+        </div>
+
+        <div class="form-group">
+            <label>Village</label>
+            <input type="text" id="village">
+        </div>
+
+        <div class="form-group">
+            <label>Khasra Number</label>
+            <input type="text" id="khasraNo">
+        </div>
+
+        <div class="form-group">
+            <label>Land Area (Kanal/Marla/Sft)</label>
+            <input type="text"
+                id="landArea"
+                placeholder="Example: 1 kanal 10 marla 136.125 sft">
+        </div>
+
+        <div class="form-group">
+            <label>Rate per Kanal (₹)</label>
+            <input type="number"
+                id="ratePerMarla"
+                placeholder="Enter Rate per Kanal"
+                min="0">
+        </div>
+
+        <div class="form-group">
+            <label>Land Compensation (₹)</label>
+            <input type="number"
+                id="landCompensation"
+                readonly>
+        </div>
+
+        <div class="form-group">
+            <label>Tree Compensation (₹)</label>
+            <input type="number"
+                id="treeCompensation"
+                min="0">
+        </div>
+
+        <div class="form-group">
+            <label>Fruit Compensation (₹)</label>
+            <input type="number"
+                id="fruitCompensation"
+                min="0">
+        </div>
+
+        <div class="form-group">
+            <label>Construction Compensation (₹)</label>
+            <input type="number"
+                id="constructionCompensation"
+                min="0">
+        </div>
+
+        <div class="form-group">
+            <label>Total Compensation (₹)</label>
+            <input type="number"
+                id="totalCompensation"
+                readonly>
+        </div>
+
+        <div class="form-group">
+            <label>Paid Amount (₹)</label>
+            <input type="number"
+                id="paidAmount"
+                min="0">
+        </div>
+
+        <div class="form-group">
+            <label>Balance Amount (₹)</label>
+            <input type="number"
+                id="balanceAmount"
+                readonly>
+        </div>
+
+        <div style="display:flex; gap:15px; justify-content:center; flex-wrap:wrap;">
+
+            <button type="button" id="updateButton">
+                💾 Update File
+            </button>
+
+            <button type="button"
+                onclick="window.location.href='all-files.html'">
+                ❌ Cancel
+            </button>
+
+            <button type="button"
+                onclick="window.location.href='dashboard.html'">
+                🏠 Dashboard
+            </button>
+
+        </div>
+
+    </div>
+
+    <div class="footer">
+        Land Acquisition Management System V2
+        <br>
+        Flood Spill Channel Division, Narbal
+    </div>
+
+    <script src="edit-file.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Payment History</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="header">
+📜 Payment History
+</div>
+
+<div class="sub-header">
+Flood Spill Channel Division, Narbal
+</div>
+
+<div class="form-container">
+
+<h2>Compensation Payment History</h2>
+
+<div class="form-group">
+
+<label>Search Payment History</label>
+
+<input
+type="text"
+id="paymentSearch"
+placeholder="Search by File Number, Owner Name or Village">
+
+</div>
+
+<div style="overflow-x:auto;">
+
+<table id="paymentHistoryTable">
+
+<thead>
+
+<tr>
+
+<th>File No</th>
+
+<th>Owner Name</th>
+
+<th>Village</th>
+
+<th>Payment Date</th>
+
+<th>Payment Amount</th>
+
+<th>Total Paid</th>
+
+<th>Balance</th>
+
+<th>Remarks</th>
+
+</tr>
+
+</thead>
+
+<tbody id="paymentHistoryBody">
+    </tbody>
+
+</table>
+
+</div>
+
+<br>
+
+<div style="display:flex; gap:15px; justify-content:center; flex-wrap:wrap;">
+
+<button type="button"
+onclick="window.location.href='payment.html'">
+💳 New Payment
+</button>
+
+<button type="button"
+onclick="window.print()">
+🖨️ Print
+</button>
+
+<button type="button"
+onclick="window.location.href='dashboard.html'">
+🏠 Dashboard
+</button>
+
+</div>
+
+</div>
+
+<div class="footer">
+Land Acquisition Management System V2
+<br>
+Flood Spill Channel Division, Narbal
+</div>
+
+<script src="payment-history.js"></script>
+</body>
+
+</html>

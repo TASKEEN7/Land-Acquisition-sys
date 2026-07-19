@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Reports</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="header">
+📄 Land Acquisition Reports
+</div>
+
+<div class="sub-header">
+Flood Spill Channel Division, Narbal
+</div>
+
+<div class="form-container">
+
+<h2>Reports & Summary</h2>
+
+<div class="stats">
+
+<div class="card">
+<h2 id="reportTotalFiles">0</h2>
+<p>Total Files</p>
+</div>
+
+<div class="card">
+<h2 id="reportTotalCompensation">₹ 0</h2>
+<p>Total Compensation</p>
+</div>
+
+<div class="card">
+<h2 id="reportTotalPaid">₹ 0</h2>
+<p>Total Paid</p>
+</div>
+
+<div class="card">
+<h2 id="reportTotalBalance">₹ 0</h2>
+<p>Total Balance</p>
+</div>
+
+</div>
+
+<h2>Detailed File Report</h2>
+
+<div style="overflow-x:auto;">
+
+<table id="reportTable">
+
+<thead>
+
+<tr>
+
+<th>File No</th>
+<th>Owner Name</th>
+<th>Village</th>
+<th>Khasra</th>
+<th>Land Area</th>
+<th>Total Compensation</th>
+<th>Paid</th>
+<th>Balance</th>
+
+</tr>
+
+</thead>
+
+<tbody id="reportTableBody">
+    </tbody>
+
+</table>
+
+</div>
+
+<br>
+
+<div style="display:flex; gap:15px; justify-content:center; flex-wrap:wrap;">
+
+<button type="button" onclick="window.print()">
+🖨️ Print Report
+</button>
+
+<button type="button" onclick="window.location.href='all-files.html'">
+📂 All Files
+</button>
+
+<button type="button" onclick="window.location.href='dashboard.html'">
+🏠 Dashboard
+</button>
+
+</div>
+
+</div>
+
+<div class="footer">
+Land Acquisition Management System V2
+<br>
+Flood Spill Channel Division, Narbal
+</div>
+
+<script src="reports.js"></script>
+</body>
+
+</html>
